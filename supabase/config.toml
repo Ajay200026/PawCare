@@ -1,0 +1,10 @@
+project_id = "jphbjbcpvklbohvpirxk"
+
+[functions.create-booking]
+verify_jwt = false
+
+[functions.send-whatsapp]
+verify_jwt = false
+
+[functions.submit-review]
+verify_jwt = false
